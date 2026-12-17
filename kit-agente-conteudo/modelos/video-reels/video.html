@@ -1,0 +1,198 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{width:1080px;height:1920px;color:#fff;position:relative;overflow:hidden;background:radial-gradient(ellipse at 35% 30%,#F4231B 0%,#E3140E 55%,#C90E0A 100%)}
+body:after{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;z-index:50;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
+.blob{position:absolute;border-radius:50%;background:#fff;filter:blur(90px);opacity:.07}
+.scene{position:absolute;inset:0;opacity:0}
+.line{position:absolute;top:400px;left:100px;width:78px;height:7px;background:#fff;transform-origin:left}
+.tag{position:absolute;top:440px;left:100px;display:inline-block;background:#fff;color:#E3140E;font-weight:800;font-size:32px;padding:12px 26px;border-radius:40px;letter-spacing:1px}
+h1{position:absolute;left:100px;right:100px;font-size:104px;line-height:.98;font-weight:800;letter-spacing:-4px}
+.sub{position:absolute;left:100px;right:110px;font-size:46px;line-height:1.22;opacity:.92}
+i[data-i]{display:inline-flex;vertical-align:-.12em}i[data-i] svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.pen{position:absolute;left:50%;top:50%;width:760px;height:150px;margin:-75px 0 0 -380px}
+.pen svg{width:100%;height:100%;overflow:visible}
+/* gancho */
+#hook h1{top:520px}
+.penbox{position:absolute;top:1000px;left:0;right:0;height:560px}
+.warn{position:absolute;top:1420px;left:50%;transform:translateX(-50%);background:#1A1A1A;color:#fff;font-weight:800;font-size:58px;padding:30px 54px;border-radius:70px;white-space:nowrap;display:flex;align-items:center;gap:20px;letter-spacing:-1px}
+.warn i{color:#FFD43B}
+/* para */
+#stop h1{top:640px;font-size:150px;letter-spacing:-6px}
+#stop .sub{top:840px;font-size:62px;font-weight:800;opacity:1;letter-spacing:-1.5px;line-height:1.1}
+.penbox2{position:absolute;top:1120px;left:0;right:0;height:500px}
+.ban{position:absolute;left:50%;top:50%;width:470px;height:470px;margin:-235px 0 0 -235px;border-radius:50%;border:36px solid #fff;box-shadow:0 30px 70px rgba(80,0,0,.4)}
+.ban:after{content:"";position:absolute;left:50%;top:50%;width:36px;height:520px;margin:-260px 0 0 -18px;background:#fff;transform:rotate(-45deg);border-radius:6px}
+/* avaliação */
+#need h1{top:520px;font-size:96px}
+.st{position:absolute;left:100px;right:100px;height:190px;border-radius:44px;background:rgba(255,255,255,.14);display:flex;align-items:center;gap:34px;padding:0 40px;opacity:0;box-shadow:inset 0 0 0 2px rgba(255,255,255,.12)}
+.st .n{width:118px;height:118px;border-radius:34px;background:#fff;color:#E3140E;display:flex;align-items:center;justify-content:center;font-size:62px;font-weight:800;flex:none}
+.st p{font-size:56px;line-height:1.1;font-weight:800;letter-spacing:-1px}
+.side{position:absolute;top:1480px;left:100px;right:100px;background:#1A1A1A;color:#fff;font-weight:800;font-size:44px;padding:30px 40px;border-radius:44px;display:flex;align-items:center;gap:22px;opacity:0;line-height:1.15}
+.side i{color:#FFD43B;font-size:64px;flex:none}
+/* dúvida */
+#doubt h1{top:520px}
+.pc{position:absolute;left:100px;right:100px;height:250px;border-radius:44px;background:rgba(255,255,255,.14);display:flex;align-items:center;gap:36px;padding:0 44px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.12);opacity:0}
+.pc .ic{width:140px;height:140px;border-radius:40px;background:#fff;color:#E3140E;display:flex;align-items:center;justify-content:center;font-size:76px;flex:none}
+.pc p{font-size:54px;line-height:1.08;font-weight:800;letter-spacing:-1px}
+/* medico */
+#app h1{top:520px}
+.stage{position:absolute;top:760px;left:0;right:0;height:1100px;perspective:2600px}
+.phone{position:absolute;left:50%;margin-left:-265px;width:530px;height:1080px;border-radius:96px;padding:12px;transform-origin:50% 0;
+background:linear-gradient(120deg,#8d8d92 0%,#2c2c2e 18%,#5b5b60 45%,#1d1d1f 70%,#77777c 100%);transform-style:preserve-3d;
+box-shadow:-50px 70px 90px rgba(70,0,0,.45),inset 0 0 0 2px rgba(255,255,255,.25)}
+.btn1,.btn2,.btn3{position:absolute;left:-6px;width:8px;background:linear-gradient(90deg,#3a3a3c,#8d8d92);border-radius:4px}
+.btn1{top:230px;height:60px}.btn2{top:320px;height:110px}.btn3{top:450px;height:110px}
+.pwr{position:absolute;right:-6px;top:360px;width:8px;height:160px;background:linear-gradient(90deg,#8d8d92,#3a3a3c);border-radius:4px}
+.bezel{width:100%;height:100%;background:#000;border-radius:85px;padding:14px}
+.scr{position:relative;width:100%;height:100%;border-radius:72px;overflow:hidden;background:#F6F4F4;color:#1A1A1A}
+.island{position:absolute;top:20px;left:50%;margin-left:-66px;width:132px;height:38px;background:#000;border-radius:24px;z-index:9}
+.glass{position:absolute;inset:0;border-radius:72px;background:linear-gradient(118deg,rgba(255,255,255,.28) 0%,rgba(255,255,255,.05) 28%,rgba(255,255,255,0) 40%);pointer-events:none;z-index:10}
+.apphd{position:absolute;top:0;left:0;right:0;height:190px;background:#E3140E;color:#fff;padding:82px 30px 0}
+.apphd b{font-size:34px;letter-spacing:-.5px}
+.near{position:absolute;top:215px;left:30px;font-size:22px;font-weight:700;color:#888;letter-spacing:.5px}
+.cl{position:absolute;left:22px;right:22px;height:200px;background:#fff;border-radius:26px;padding:20px;box-shadow:0 6px 18px rgba(0,0,0,.06);opacity:0}
+.cl .row{display:flex;align-items:center;gap:18px}
+.cl .ic{width:70px;height:70px;border-radius:20px;background:#FDE3E2;color:#E3140E;display:flex;align-items:center;justify-content:center;font-size:36px;flex:none}
+.cl b{display:block;font-size:26px;letter-spacing:-.3px}.cl span{font-size:20px;color:#777}
+.cl em{margin-left:auto;font-style:normal;font-weight:800;font-size:22px;color:#E3140E}
+.slots{display:flex;gap:10px;margin-top:20px}
+.slots div{flex:1;text-align:center;font-size:22px;font-weight:800;padding:14px 0;border-radius:16px;background:#F3F1F1;color:#1A1A1A}
+.slots div.on{background:#E3140E;color:#fff}
+.toast{position:absolute;left:22px;right:22px;top:720px;background:#1A1A1A;color:#fff;border-radius:26px;padding:24px;font-size:24px;font-weight:800;display:flex;align-items:center;gap:14px;opacity:0}
+.toast span{width:50px;height:50px;border-radius:50%;background:#34C759;display:flex;align-items:center;justify-content:center;font-size:28px;flex:none}
+.floor{position:absolute;left:300px;top:1800px;width:480px;height:80px;border-radius:50%;background:rgba(70,0,0,.55);filter:blur(40px)}
+/* final */
+#cta{text-align:center}
+#cta .lg{position:absolute;top:500px;left:50%;width:360px;margin-left:-180px}
+#cta h1{top:920px;left:80px;right:80px;font-size:120px}
+#cta .pill{position:absolute;left:50%;transform:translateX(-50%);background:#fff;color:#E3140E;font-size:46px;font-weight:800;padding:30px 54px;border-radius:70px;white-space:nowrap;display:flex;align-items:center;gap:16px}
+#cta .p1{top:1250px}#cta .p2{top:1410px;background:#1A1A1A;color:#fff}
+</style></head><body class="story">
+<div class="blob" id="b1" style="width:700px;height:700px"></div><div class="blob" id="b2" style="width:600px;height:600px"></div>
+<img class="wm white-logo" src="logo.png">
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#e9e9ee"/><stop offset="1" stop-color="#b9b9c2"/></linearGradient>
+<linearGradient id="gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6f9e"/><stop offset="1" stop-color="#2b3b63"/></linearGradient>
+<linearGradient id="gw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7f0ff"/><stop offset="1" stop-color="#8fc7e8"/></linearGradient>
+<symbol id="pen" viewBox="0 0 760 150">
+<ellipse cx="380" cy="140" rx="330" ry="10" fill="rgba(70,0,0,.35)"/>
+<rect x="20" y="30" width="170" height="90" rx="30" fill="url(#gc)"/>
+<rect x="40" y="38" width="30" height="74" rx="6" fill="rgba(255,255,255,.18)"/>
+<rect x="170" y="25" width="470" height="100" rx="44" fill="url(#gb)"/>
+<rect x="190" y="32" width="430" height="14" rx="7" fill="rgba(255,255,255,.9)"/>
+<rect x="330" y="50" width="150" height="50" rx="14" fill="url(#gw)" stroke="#9fb3c8" stroke-width="3"/>
+<g fill="#5a7590"><rect x="350" y="58" width="4" height="12"/><rect x="370" y="58" width="4" height="18"/><rect x="390" y="58" width="4" height="12"/><rect x="410" y="58" width="4" height="18"/><rect x="430" y="58" width="4" height="12"/><rect x="450" y="58" width="4" height="18"/></g>
+<rect x="630" y="40" width="70" height="70" rx="18" fill="#cfd0d6"/>
+<rect x="696" y="58" width="40" height="34" rx="10" fill="#9a9ba3"/>
+<rect x="732" y="71" width="26" height="8" rx="4" fill="#d9d9de"/>
+</symbol></defs></svg>
+
+<div class="scene" id="hook"><div class="line"></div><div class="tag">ATENÇÃO</div>
+<h1>Tá usando caneta pra emagrecer sem receita?</h1>
+<div class="penbox"><div class="pen" id="pen1"><svg><use href="#pen"/></svg></div></div>
+<div class="warn"><i data-i="alert"></i> Sem receita?</div>
+</div>
+
+<div class="scene" id="stop"><h1>Para tudo <i data-i="hand"></i></h1>
+<div class="sub">Isso pode sair caro pra sua saúde.</div>
+<div class="penbox2"><div class="pen" id="pen2" style="transform:scale(.8) rotate(-20deg)"><svg><use href="#pen"/></svg></div><div class="ban"></div></div>
+</div>
+
+<div class="scene" id="need"><div class="line"></div><div class="tag">PRECISA DE AVALIAÇÃO</div>
+<h1>Esse remédio pede:</h1>
+<div class="st" style="top:760px"><div class="n"><i data-i="dose"></i></div><p>Dose certa</p></div>
+<div class="st" style="top:990px"><div class="n"><i data-i="lab"></i></div><p>Exames</p></div>
+<div class="st" style="top:1220px"><div class="n"><i data-i="steth"></i></div><p>Acompanhamento</p></div>
+<div class="side"><i data-i="alert"></i><span>Sem isso, os efeitos colaterais podem ser sérios</span></div>
+</div>
+
+<div class="scene" id="doubt"><div class="line"></div><div class="tag">E AGORA?</div>
+<h1>Ficou na dúvida?</h1>
+<div class="pc" style="top:840px"><div class="ic"><i data-i="help"></i></div><p>Não sabe quem pode receitar?</p></div>
+<div class="pc" style="top:1140px"><div class="ic"><i data-i="clock"></i></div><p>Acha que não tem tempo pra consulta?</p></div>
+</div>
+
+<div class="scene" id="app"><div class="line"></div><div class="tag">CHAMA A MEDICO</div>
+<h1>Especialista perto de você</h1>
+<div class="floor"></div>
+<div class="stage"><div class="phone"><div class="btn1"></div><div class="btn2"></div><div class="btn3"></div><div class="pwr"></div>
+<div class="bezel"><div class="scr"><div class="island"></div>
+<div class="apphd"><b>MediCo</b></div>
+<div class="near">PERTO DE VOCÊ · HORÁRIOS LIVRES</div>
+<div class="cl" style="top:260px"><div class="row"><div class="ic"><i data-i="steth"></i></div><div><b>Endocrinologia</b><span>Medicina</span></div><em>0,8 km</em></div>
+<div class="slots"><div>09:00</div><div class="on" id="slot">14:30</div><div>16:00</div></div></div>
+<div class="cl" style="top:480px"><div class="row"><div class="ic"><i data-i="apple"></i></div><div><b>Nutrição</b><span>Nutricionista</span></div><em>1,2 km</em></div>
+<div class="slots"><div>10:00</div><div>11:30</div><div>17:00</div></div></div>
+<div class="toast"><span><i data-i="check"></i></span>Agendado, sem telefonar!</div>
+<div class="glass"></div></div></div></div></div>
+</div>
+
+<div class="scene" id="cta"><img class="lg white-logo" src="logo.png">
+<h1>Não se arrisque</h1>
+<div class="pill p1"><i data-i="cal"></i> Agende com um especialista</div>
+<div class="pill p2"><i data-i="up"></i> Link na bio</div></div>
+
+<script>
+// TL: início (s) de cada fala e a cena dela; gerado pelo narrar.py
+const TL={"t": [0.15, 3.58, 7.64, 13.33, 17.33, 19.8, 23.34, 33.02], "s": [0, 1, 2, 2, 3, 3, 4, 5], "end": 40.99};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-x,3),eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const p=(t,a,d)=>cl((t-a)/d);
+const SC=['hook','stop','need','doubt','app','cta'].map(id=>document.getElementById(id));
+const F=(sc,j=0)=>TL.t[TL.s.indexOf(sc)+j];
+const SS=SC.map((_,k)=>k?F(k)-.25:0),SE=SS.map((_,k)=>SS[k+1]||TL.end+1);
+window.DURATION=TL.end;
+function vis(el,o,y=0,s=1){el.style.opacity=o;el.style.transform=`translateY(${y}px) scale(${s})`}
+function hdr(sc,a){const l=sc.querySelector('.line');if(l)l.style.transform=`scaleX(${eo(p(t0,a,.4))})`;
+ const tg=sc.querySelector('.tag');if(tg){const k=eo(p(t0,a+.05,.4));vis(tg,k,30*(1-k))}
+ const h=sc.querySelector('h1');if(h){const k=eo(p(t0,a+.12,.5));vis(h,k,60*(1-k),.94+.06*k)}
+ const s=sc.querySelector('.sub');if(s){const k=eo(p(t0,a+.6,.5));vis(s,k,40*(1-k))}}
+let t0=0;
+window.seek=function(t){t0=t;
+  $('#b1').style.transform=`translate(${-150+120*Math.sin(t*.35)}px,${200+80*Math.cos(t*.3)}px)`;
+  $('#b2').style.transform=`translate(${650+100*Math.cos(t*.4)}px,${1300+90*Math.sin(t*.33)}px)`;
+  SC.forEach((sc,k)=>{const last=k==SC.length-1,inK=k?p(t,SS[k]-.05,.35):1,outK=last?0:eio(p(t,SE[k]-.4,.4));
+    sc.style.opacity=inK*(1-outK);sc.style.transform=`translateY(${-70*outK}px)`;sc.style.display=inK>0&&outK<1?'block':'none';
+    if(k!=5&&k!=0)hdr(sc,SS[k])});
+  // gancho: título com "soco" já no 1º frame, caneta gira entrando, selo treme
+  hdr(SC[0],-.3);const hk=p(t,0,.45);$('#hook h1').style.transform=`scale(${.9+.1*back(hk)})`;$('#hook h1').style.opacity=1;
+  const pk=p(t,.3,.8);$('#pen1').style.opacity=cl(pk*2);$('#pen1').style.transform=`translateX(${-700*(1-eo(pk))}px) rotate(${-14+4*Math.sin(t*1.5)}deg) scale(1.15)`;
+  const wk=p(t,1.1,.5);$('.warn').style.opacity=cl(wk*2);$('.warn').style.transform=`translateX(-50%) scale(${wk>0?back(wk):0}) rotate(${t>1.6?3*Math.sin(t*14)*Math.exp(-((t-1.6)%1.8)*2.5):0}deg)`;
+  // para tudo: proibido entra girando
+  const S=SS[1],bk=p(t,S+.5,.55);$('.ban').style.opacity=cl(bk*2);$('.ban').style.transform=`scale(${bk>0?back(bk):0}) rotate(${-90*(1-eo(bk))}deg)`;
+  $('#stop h1').style.transform+=` rotate(${t>S+.2&&t<S+1.4?2*Math.sin((t-S)*20)*(1-p(t,S+.2,1.2)):0}deg)`;
+  // avaliação: itens com "dose certa, exames e acompanhamento"
+  const N=F(2);[1.6,2.7,3.6].forEach((d,j)=>{const c=$$('.st')[j],k=eo(p(t,N+d,.45));c.style.opacity=k;c.style.transform=`translateX(${-140*(1-k)}px)`;
+    c.querySelector('.n').style.transform=`scale(${k>0?back(p(t,N+d+.1,.5)):0})`});
+  const sd=p(t,F(2,1)-.1,.5);$('.side').style.opacity=cl(sd*2);$('.side').style.transform=`scale(${sd>0?.85+.15*back(sd):.85})`;
+  // dúvida
+  $$('.pc').forEach((c,j)=>{const a=F(3,j)-.1,k=eo(p(t,a,.45));c.style.opacity=k;c.style.transform=`translateX(${-140*(1-k)}px)`;
+    const ic=c.querySelector('.ic');ic.style.transform=`rotate(${k>0?10*Math.sin((t-a)*3):0}deg)`});
+  // medico: celular sobe, cartões entram, horário escolhido, aviso de agendado
+  const A=SS[4],pin=eo(p(t,A+.1,.8));
+  $('.phone').style.transform=`translateY(${900*(1-pin)}px) scale(.8) rotateY(${-12+3*Math.sin(t*.8)}deg) rotateX(${6+1.5*Math.cos(t*.6)}deg) rotateZ(${-3+Math.sin(t*.5)}deg)`;
+  $('.floor').style.opacity=pin;
+  $$('.cl').forEach((c,j)=>{const k=p(t,A+1.2+j*.9,.45);c.style.opacity=cl(k*2);c.style.transform=`translateY(${40*(1-eo(k))}px) scale(${k>0?.92+.08*back(k):.92})`});
+  const on=t>A+5.2;$('#slot').className=on?'on':'';$('#slot').style.transform=`scale(${on?1+.12*Math.exp(-(t-A-5.2)*4):1})`;
+  const ts=p(t,A+6.6,.5);$('.toast').style.opacity=cl(ts*2);$('.toast').style.transform=`translateY(${60*(1-eo(ts))}px)`;
+  // final
+  const C0=SS[5],lc=p(t,C0,.6);vis($('#cta .lg'),cl(lc*2)*.95,0,lc>0?back(lc):0);
+  const ch=p(t,C0+.3,.5);$('#cta h1').style.opacity=cl(ch*2);$('#cta h1').style.transform=`scale(${ch>0?back(ch):0})`;
+  $$('#cta .pill').forEach((pl,j)=>{const k=p(t,C0+(j?4.6:2.6),.5),pulse=1+.04*Math.sin(Math.max(0,t-C0-3)*5);
+    pl.style.opacity=cl(k*2);pl.style.transform=`translateX(-50%) scale(${(k>0?back(k):0)*pulse})`});
+};
+const ICONS={alert:'<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4M12 17h.01"/>',hand:'<path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>',dose:'<path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a1 1 0 0 1-1.4 0l-2.6-2.6a1 1 0 0 1 0-1.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/>',lab:'<path d="M9 2v6L4 18a2 2 0 0 0 1.8 3h12.4a2 2 0 0 0 1.8-3L15 8V2M8 2h8M6.5 15h11"/>',help:'<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/>',cal:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',lock:'<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',up:'<path d="M12 19V5M5 12l7-7 7 7"/>',down:'<path d="M12 5v14M19 12l-7 7-7-7"/>',
+plus:'<path d="M12 5v14M5 12h14"/>',x:'<path d="M18 6 6 18M6 6l12 12"/>',check:'<path d="M20 6 9 17l-5-5"/>',
+rocket:'<path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>',
+pin:'<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+card:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>',
+tooth:'<path d="M12 5.5C10.5 4 9 3 7 3 4.5 3 3 5 3 7.5c0 2 .8 3.2 1.5 4.5.7 1.4.8 3 1 5 .2 2 .8 4 2 4s1.6-2 2-4c.3-1.6.8-3 2.5-3s2.2 1.4 2.5 3c.4 2 .8 4 2 4s1.8-2 2-4c.2-2 .3-3.6 1-5 .7-1.3 1.5-2.5 1.5-4.5C21 5 19.5 3 17 3c-2 0-3.5 1-5 2.5z"/>',
+apple:'<path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z"/><path d="M10 2c1 .5 2 2 2 5"/>',
+brain:'<path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M12 5v13"/>',
+steth:'<path d="M5 3H4a1 1 0 0 0-1 1v5a5 5 0 0 0 10 0V4a1 1 0 0 0-1-1h-1"/><path d="M8 14v1a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/>',
+phoneoff:'<path d="M10.7 13.3a16 16 0 0 0 3.4 2.6l1.3-1.3a2 2 0 0 1 2.1-.5 13 13 0 0 0 2.8.7A2 2 0 0 1 22 17v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3 5.2 2 2 0 0 1 5 3h3a2 2 0 0 1 2 1.7 13 13 0 0 0 .7 2.8 2 2 0 0 1-.5 2.1L8.9 10.9M22 2 2 22"/>'};
+$$('i[data-i]').forEach(e=>e.innerHTML='<svg viewBox="0 0 24 24">'+ICONS[e.dataset.i]+'</svg>');
+seek(0);
+</script></body></html>
